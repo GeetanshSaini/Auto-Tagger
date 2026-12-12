@@ -1,0 +1,42 @@
+# Canonical tags. parent = position in the tree. synonyms are mapped to the canonical name.
+- {name: Technology}
+- {name: Lifestyle}
+# categories (these are what the classifier predicts)
+- {name: Data Science, parent: Technology}
+- {name: Web Development, parent: Technology}
+- {name: Cloud & DevOps, parent: Technology}
+- {name: Cybersecurity, parent: Technology}
+- {name: Finance, parent: Lifestyle}
+- {name: Health, parent: Lifestyle}
+- {name: Travel, parent: Lifestyle}
+- {name: Food, parent: Lifestyle}
+# specific topics and tools
+- {name: Machine Learning, parent: Data Science, synonyms: [ml, machine-learning]}
+- {name: Artificial Intelligence, parent: Data Science, synonyms: [ai]}
+- {name: Deep Learning, parent: Machine Learning, synonyms: [neural network, neural networks]}
+- {name: Natural Language Processing, parent: Machine Learning, synonyms: [nlp]}
+- {name: Data Visualization, parent: Data Science, synonyms: [data visualisation]}
+- {name: Python, parent: Technology}
+- {name: SQL, parent: Data Science}
+- {name: pandas, parent: Python}
+- {name: scikit-learn, parent: Machine Learning, synonyms: [sklearn, scikit learn]}
+- {name: PyTorch, parent: Deep Learning}
+- {name: TensorFlow, parent: Deep Learning}
+- {name: Tableau, parent: Data Visualization}
+- {name: React, parent: Web Development, synonyms: [reactjs, react.js, react framework]}
+- {name: JavaScript, parent: Web Development}
+- {name: CSS, parent: Web Development}
+- {name: HTML, parent: Web Development}
+- {name: Node.js, parent: Web Development, synonyms: [nodejs]}
+- {name: Docker, parent: Cloud & DevOps}
+- {name: Kubernetes, parent: Cloud & DevOps, synonyms: [k8s]}
+- {name: CI/CD, parent: Cloud & DevOps, synonyms: [ci/cd pipeline, continuous integration, continuous delivery]}
+- {name: AWS, parent: Cloud & DevOps, synonyms: [amazon web services]}
+- {name: Phishing, parent: Cybersecurity}
+- {name: Encryption, parent: Cybersecurity}
+- {name: Investing, parent: Finance, synonyms: [investment, investments]}
+- {name: Budgeting, parent: Finance, synonyms: [budget]}
+- {name: Yoga, parent: Health}
+- {name: Nutrition, parent: Health}
+- {name: Backpacking, parent: Travel}
+- {name: Baking, parent: Food}
