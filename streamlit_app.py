@@ -13,6 +13,10 @@ SAMPLE = """ This app is build to Examine and Suggest you Tags,
 This is an advanced app which will suggest you best Tags for your
 content so that the reach of your content will be increase.
 
+## Deployment
+We build a REST API, push the image through a CI/CD pipeline and run it on AWS. Kubernetes can scale the
+containers when traffic grows. Google and Amazon both offer managed services for this."""
+
 
 
 
