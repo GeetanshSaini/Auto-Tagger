@@ -8,14 +8,12 @@ from tagger.storage import Store
 
 st.set_page_config(page_title="Auto Tagger", page_icon="🏷️")
 
-SAMPLE_TITLE = "Deploying a machine learning model with Docker"
-SAMPLE = """## Why containers?
-A scikit-learn model that works on your laptop can fail on a server. Docker packages the Python code,
-the model and its libraries into one image.
+SAMPLE_TITLE = " Enter the Title of your content : "
+SAMPLE = """ This app is build to Examine and Suggest you Tags,
+This is an advanced app which will suggest you best Tags for your
+content so that the reach of your content will be increase.
 
-## Deployment
-We build a REST API, push the image through a CI/CD pipeline and run it on AWS. Kubernetes can scale the
-containers when traffic grows. Google and Amazon both offer managed services for this."""
+
 
 
 @st.cache_resource
