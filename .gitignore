@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.joblib
+models/transformer/
+data/reuters.zip
+data/training_with_feedback.csv
+.env
