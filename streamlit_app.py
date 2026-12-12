@@ -1,4 +1,4 @@
-"""Web app.  Run: streamlit run streamlit_app.py"""
+""" Auto-Tagging Application """
 import json
 
 import streamlit as st
